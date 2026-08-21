@@ -5,7 +5,7 @@
   kirti-portfolio - v2
 </h1>
 <p align="center">
-  The second iteration of my personal site built with Vite and React 19, no UI framework — a technical spec-sheet layout with a canvas hero that decodes a portrait into its own luminance values (0–9).
+  The second iteration of <a href="https://kirti-portfolio-v2.vercel.app/" target="_blank">kirti-portfolio-v2.vercel.app</a>, built with Vite and React 19, no UI framework — a technical spec-sheet layout with a canvas hero that decodes a portrait into its own luminance values (0–9).
 </p>
 <p align="center">
   <img src="src/assets/view.png" width="100%" alt="https://kirti-portfolio-v2.vercel.app/"/>
@@ -41,7 +41,7 @@
    npm run preview
    ```
 
-Pushing to `main` auto-deploys to GitHub Pages via `.github/workflows/deploy.yml`.
+Deployed on [Vercel](https://kirti-portfolio-v2.vercel.app/) — pushing to `main` triggers a new deployment.
 
 ## 📁 structure
 
@@ -50,7 +50,6 @@ Pushing to `main` auto-deploys to GitHub Pages via `.github/workflows/deploy.yml
 ├── index.html                     # page shell, <title>, font imports
 ├── vite.config.js
 ├── eslint.config.js
-├── .github/workflows/deploy.yml   # auto-deploys to GitHub Pages on push to main
 ├── public/                        # served as-is at the site root
 │   ├── profile.png                # ← your photo for the hero plate
 │   ├── Kirti-Gautam-Resume.pdf    # ← your CV; the CV buttons point here
