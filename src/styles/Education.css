@@ -1,0 +1,20 @@
+.edu-row {
+  display: grid;
+  grid-template-columns: 120px 1fr auto;
+  gap: 24px;
+  align-items: center;
+  padding: 24px 4px;
+  border-top: 1px solid var(--line);
+  transition: padding-left 200ms ease;
+}
+.edu-row:last-child { border-bottom: 1px solid var(--line); }
+.edu-row:hover { padding-left: 14px; }
+
+.edu-span { font-size: 9.5px; letter-spacing: 0.14em; color: var(--acc); }
+.edu-main h3 { font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
+.edu-main p { font-size: 11px; color: var(--dim); margin-top: 6px; }
+.edu-score { font-family: 'Archivo', sans-serif; font-size: 17px; font-weight: 800; }
+
+@media (max-width: 600px) {
+  .edu-row { grid-template-columns: 1fr; gap: 10px; }
+}

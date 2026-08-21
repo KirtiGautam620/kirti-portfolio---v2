@@ -1,0 +1,6 @@
+/* App shell. Section-specific rules live in src/styles/<Component>.css. */
+
+.App {
+  position: relative;
+  overflow-x: hidden;
+}

@@ -1,0 +1,16 @@
+.about { max-width: 62ch; display: flex; flex-direction: column; gap: 20px; }
+
+.about-lead {
+  font-family: 'Archivo', sans-serif;
+  font-size: clamp(20px, 2.7vw, 30px);
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+.about p { font-size: 13px; line-height: 1.9; color: var(--body); font-weight: 300; }
+.about-note {
+  color: var(--dim) !important;
+  border-left: 1px solid var(--acc);
+  padding-left: 16px;
+}

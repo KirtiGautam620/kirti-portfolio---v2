@@ -1,0 +1,50 @@
+/* Design tokens + element resets, scoped to the app root.
+   Everything else lives in the per-component stylesheet next to it. */
+
+.root {
+  --bg: #0B0C10;
+  --panel: #0E1017;
+  --ink: #E9E7E1;
+  --dim: #787F91;
+  --body: #B9B7B2;
+  --line: rgba(233, 231, 225, 0.11);
+  --hot: rgba(233, 231, 225, 0.28);
+  --acc: #D8A047;
+
+  background: var(--bg);
+  color: var(--ink);
+  min-height: 100vh;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+.root * { box-sizing: border-box; }
+.root a { color: inherit; text-decoration: none; }
+.root h1, .root h2, .root h3 { margin: 0; font-family: 'Archivo', system-ui, sans-serif; }
+.root p { margin: 0; }
+.root ul { margin: 0; padding: 0; list-style: none; }
+.root :focus-visible { outline: 1px solid var(--acc); outline-offset: 3px; }
+
+/* Shared page gutter. */
+main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Tag pills — used by Work and Experience. */
+.tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 16px; }
+.tags span {
+  border: 1px solid var(--line);
+  padding: 5px 10px;
+  font-size: 9px;
+  letter-spacing: 0.13em;
+  color: var(--dim);
+}
+
+.ok { color: var(--acc); }
+
+@media (max-width: 600px) {
+  main { padding: 0 16px; }
+}

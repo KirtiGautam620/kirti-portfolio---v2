@@ -1,0 +1,13 @@
+.progress {
+  position: fixed;
+  top: 49px; left: 0; right: 0;
+  height: 1px;
+  z-index: 50;
+  background: transparent;
+}
+.progress span {
+  display: block;
+  height: 100%;
+  background: var(--acc);
+  transition: width 120ms linear;
+}

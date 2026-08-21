@@ -1,0 +1,63 @@
+import React, { useState } from "react";
+import Section from "./Section";
+import { WORK } from "../data/work";
+import "../styles/Work.css";
+
+export default function Work() {
+  const [open, setOpen] = useState(null);
+
+  return (
+    <Section index="01" label="SELECTED WORK">
+      <div className="work">
+        {WORK.map((p) => (
+          <article
+            key={p.n}
+            className={`card ${open === p.n ? "open" : ""}`}
+            onClick={() => setOpen(open === p.n ? null : p.n)}
+          >
+            <div className="card-top">
+              <span className="card-n">{p.n}</span>
+              <div className="card-title">
+                <h3>{p.title}</h3>
+                <p>{p.kind}</p>
+              </div>
+              <span className="card-year">{p.year}</span>
+              <span className="card-toggle">{open === p.n ? "−" : "+"}</span>
+            </div>
+            <div className="card-body">
+              <div className="card-inner">
+                {p.body.map((b, i) => (
+                  <p key={i}>{b}</p>
+                ))}
+                {p.links?.length > 0 && (
+                  <div className="card-links">
+                    {p.links.map((l) => (
+                      <a
+                        key={l.href}
+                        href={l.href}
+                        target="_blank"
+                        rel="noreferrer"
+                        /* A collapsed card is visually hidden but still in the
+                           DOM — keep its links out of the tab order. */
+                        tabIndex={open === p.n ? 0 : -1}
+                        /* The card itself toggles on click — keep that off the links. */
+                        onClick={(e) => e.stopPropagation()}
+                      >
+                        {l.label} ↗
+                      </a>
+                    ))}
+                  </div>
+                )}
+                <div className="tags">
+                  {p.tags.map((t) => (
+                    <span key={t}>{t}</span>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </Section>
+  );
+}

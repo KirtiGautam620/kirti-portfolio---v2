@@ -1,0 +1,7 @@
+/* No frame, no panel — the decoded portrait sits directly on the page. */
+.plate-stage canvas {
+  display: block;
+  width: 100%;
+  cursor: crosshair;
+  touch-action: none;
+}
