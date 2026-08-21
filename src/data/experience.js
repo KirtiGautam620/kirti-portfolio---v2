@@ -16,7 +16,7 @@ export const EXPERIENCE = [
   {
     company: "Kognics",
     role: "Full Stack Developer Intern",
-    span: "MAR 2026 — JUN 2026",
+    span: "JUN 2026",
     tags: ["Salesforce", "LWC", "Apex", "SOQL"],
     points: [
       "Built a Vendor Risk Assessment application end to end, automating security and compliance evaluation across five custom objects.",
