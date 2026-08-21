@@ -8,7 +8,7 @@
   The second iteration of my personal site built with Vite and React 19, no UI framework — a technical spec-sheet layout with a canvas hero that decodes a portrait into its own luminance values (0–9).
 </p>
 <p align="center">
-  <img src="src/assets/view.png" width="100%" alt="kirti-portfolio-v2-view"/>
+  <img src="src/assets/view.png" width="100%" alt="https://kirti-portfolio-v2.vercel.app/"/>
 </p>
 
 ## 🛠 set-up
