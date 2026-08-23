@@ -3,8 +3,24 @@
    empty and the row simply doesn't appear. */
 
 export const WORK = [
-  {
+    {
     n: "01",
+    year: "2026",
+    title: "Reneo",
+    kind: "Multi-Seller Commerce Platform",
+    tags: ["TypeScript", "Express", "PostgreSQL", "Supabase", "Next.js", "Vitest"],
+    body: [
+      "Multi-seller commerce backend built for correctness under concurrency — two buyers hitting the last unit at the same instant cannot both succeed.",
+      "Order creation lives in a plpgsql function that checks stock, decrements it and writes the order atomically, closing the read-then-write window an application-level check leaves open. Proved with concurrent Vitest tests that fail against the naive path.",
+      "Row Level Security on every table for buyer/seller isolation, a transactional outbox worker so side effects survive crashes, and keyset pagination for stable ordering under concurrent inserts.",
+    ],
+    links: [
+      { label: "LIVE SITE", href: "https://reneo-delta.vercel.app/" },
+      { label: "CODE", href: "https://github.com/KirtiGautam620/reneo" },
+    ],
+  },
+  {
+    n: "02",
     year: "2026",
     title: "MedusaAI",
     kind: "Agentic AI Research Assistant",
@@ -20,7 +36,7 @@ export const WORK = [
     ],
   },
   {
-    n: "02",
+    n: "03",
     year: "2025",
     title: "Telesana",
     kind: "Telemedicine Platform",
@@ -36,7 +52,7 @@ export const WORK = [
     ],
   },
   {
-    n: "03",
+    n: "04",
     year: "2026",
     title: "Loan Analytics & Credit Risk",
     kind: "Ten-View Tableau Dashboard",
@@ -54,7 +70,7 @@ export const WORK = [
     ],
   },
   {
-    n: "04",
+    n: "05",
     year: "2025",
     title: "Attendance Calculator",
     kind: "Cross-Platform Mobile Tracker",
@@ -73,7 +89,7 @@ export const WORK = [
     ],
   },
   {
-    n: "05",
+    n: "06",
     year: "2026",
     title: "Himalayan Feeds",
     kind: "Brand Concept — Built on Spec",

@@ -32,7 +32,7 @@ export const HERO_INDEX = [
 
 export const HERO_STATS = [
   { value: "8.42", label: "CGPA" },
-  { value: "05", label: "SHIPPED PROJECTS" },
+  { value: "06", label: "SHIPPED PROJECTS" },
   { value: "1 mo", label: "FULL-STACK INTERNSHIP @ KOGNICS" },
 ];
 
