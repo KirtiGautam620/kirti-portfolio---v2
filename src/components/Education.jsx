@@ -5,7 +5,7 @@ import "../styles/Education.css";
 
 export default function Education() {
   return (
-    <Section index="05" label="ACADEMIC TIMELINE">
+    <Section index="06" label="ACADEMIC TIMELINE">
       <div className="edu">
         {EDUCATION.map((e) => (
           <div className="edu-row" key={e.school}>

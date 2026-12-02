@@ -1,0 +1,57 @@
+.pm { margin-bottom: 44px; padding: 20px; border: 1px solid var(--line); background: var(--panel); }
+
+.pm-head { margin-bottom: 14px; }
+.root .pm-head h3 { font-size: 18px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 4px; }
+.root .pm-head p { font-size: 12.5px; color: var(--dim); }
+
+.pm-k { font-size: 9px; letter-spacing: 0.16em; color: var(--dim); }
+.pm-needs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 14px; }
+.pm-needs .pm-k { margin-right: 4px; }
+.pm-needs button {
+  background: none;
+  border: 1px solid var(--line);
+  color: var(--body);
+  font: inherit;
+  font-size: 11px;
+  padding: 7px 12px;
+  cursor: pointer;
+  transition: color 140ms ease, border-color 140ms ease, background 140ms ease;
+}
+.pm-needs button:hover { color: var(--acc); border-color: var(--hot); }
+.pm-needs button.on { background: var(--acc); border-color: var(--acc); color: var(--bg); font-weight: 600; }
+
+.pm-svg { display: block; max-width: 100%; touch-action: none; cursor: crosshair; user-select: none; }
+.pm-frame { fill: none; stroke: var(--line); }
+.pm-cross { stroke: var(--line); stroke-dasharray: 2 5; }
+.pm-axis { fill: var(--dim); font-size: 9.5px; letter-spacing: 0.12em; font-family: inherit; pointer-events: none; }
+
+.pm-link { stroke: var(--acc); stroke-width: 1.5; stroke-dasharray: 4 4; pointer-events: none; }
+.pm-dot { pointer-events: none; }
+.pm-dot circle { fill: var(--panel); stroke: var(--body); stroke-width: 1.5; transition: r 160ms ease; }
+.pm-dot text { fill: var(--body); font-size: 11px; font-family: inherit; }
+.pm-dot.on circle { fill: var(--acc); stroke: var(--acc); }
+.pm-dot.on text { fill: var(--ink); font-weight: 600; }
+
+.pm-you rect { fill: var(--ink); stroke: var(--bg); stroke-width: 2; }
+.pm-halo { fill: rgba(233, 231, 225, 0.08); stroke: var(--hot); }
+.pm-you { cursor: grab; outline: none; }
+.pm-you:focus-visible .pm-halo { stroke: var(--acc); stroke-width: 2; }
+
+.pm-result { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+.pm-result > div { display: grid; gap: 3px; }
+.pm-result b { font-family: 'Archivo', system-ui, sans-serif; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+.pm-result em { font-style: normal; font-size: 11px; color: var(--dim); letter-spacing: 0.04em; }
+.pm-result button {
+  background: var(--acc);
+  color: var(--bg);
+  border: 1px solid var(--acc);
+  font: inherit;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+.pm-result button:hover { opacity: 0.88; }
+
+.root .pm-note { margin-top: 12px; font-size: 11px; color: var(--dim); font-weight: 300; }

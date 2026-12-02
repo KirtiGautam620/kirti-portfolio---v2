@@ -1,0 +1,98 @@
+.practice { --bad: #D9644A; }
+
+.practice .p-lead { font-size: 13px; line-height: 1.85; color: var(--body); font-weight: 300; max-width: 72ch; margin-bottom: 32px; }
+
+.p-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-bottom: 52px; }
+.p-stats > div { border-top: 1px solid var(--line); padding-top: 14px; }
+.p-stats b { display: block; font-family: 'Archivo', system-ui, sans-serif; font-size: 34px; font-weight: 800; letter-spacing: -0.02em; }
+.p-stats b.ok { color: var(--acc); }
+.p-stats span { font-size: 11px; color: var(--dim); letter-spacing: 0.04em; }
+
+.p-h { display: flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+.p-h i { font-style: normal; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--acc); border: 1px solid var(--line); padding: 3px 7px; }
+.practice .p-sub { font-size: 12.5px; line-height: 1.8; color: var(--body); font-weight: 300; max-width: 74ch; margin-bottom: 18px; }
+
+/* ---------- svg ---------- */
+.p-svg { display: block; max-width: 100%; overflow: visible; margin-bottom: 14px; }
+.p-grid { stroke: var(--line); stroke-width: 1; }
+.p-due-line { stroke: var(--acc); stroke-width: 1; stroke-dasharray: 3 4; opacity: 0.55; }
+.p-tick { fill: var(--dim); font-size: 10px; font-family: inherit; }
+.p-axis-title { fill: var(--body); font-size: 11px; font-family: inherit; letter-spacing: 0.04em; }
+.p-end-label { fill: var(--ink); font-size: 12px; font-weight: 600; font-family: inherit; }
+.p-today { stroke: var(--hot); stroke-width: 1; }
+.p-today-label { fill: var(--dim); font-size: 9px; letter-spacing: 0.16em; font-family: inherit; }
+
+.p-curve { fill: none; stroke-width: 1.2; cursor: pointer; transition: opacity 160ms ease, stroke 160ms ease; vector-effect: non-scaling-stroke; }
+.p-curve.graduated { stroke: var(--dim); opacity: 0.28; }
+.p-curve.upcoming { stroke: var(--body); opacity: 0.32; }
+.p-curve.due { stroke: var(--acc); opacity: 0.9; stroke-width: 1.5; }
+.p-curve.dim { opacity: 0.1; }
+.p-curve.due.dim { opacity: 0.4; }
+.p-curve.sel { stroke: var(--ink); opacity: 1; stroke-width: 2.4; }
+.p-curve:hover { opacity: 1; }
+.p-avg { fill: none; stroke: var(--ink); stroke-width: 2.2; stroke-dasharray: 7 5; pointer-events: none; }
+.p-halo { fill: none; stroke: var(--bg); stroke-width: 6; pointer-events: none; }
+.p-due-dot { fill: var(--acc); stroke: var(--bg); stroke-width: 1.5; pointer-events: none; }
+
+.p-step { fill: none; stroke: var(--acc); stroke-width: 2; }
+.p-bar { fill: var(--acc); opacity: 0.85; }
+.p-bar.partial { opacity: 0.4; }
+.p-rev { fill: none; stroke: var(--body); stroke-width: 1.5; opacity: 0.85; }
+
+/* ---------- chips + detail ---------- */
+.p-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.p-chip {
+  background: none;
+  border: 1px solid var(--line);
+  color: var(--dim);
+  font: inherit;
+  font-size: 10.5px;
+  padding: 5px 9px;
+  cursor: pointer;
+  transition: color 140ms ease, border-color 140ms ease;
+}
+.p-chip.due { color: var(--acc); border-color: rgba(216, 160, 71, 0.45); }
+.p-chip:hover { color: var(--ink); border-color: var(--hot); }
+.p-chip.on { color: var(--bg); background: var(--ink); border-color: var(--ink); }
+
+.p-detail {
+  display: grid;
+  grid-template-columns: 1.6fr 1.2fr 0.8fr 1fr;
+  gap: 16px 24px;
+  align-items: center;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  padding: 16px 18px;
+  margin-bottom: 60px;
+}
+.practice .p-detail h4 { margin: 0 0 4px; font-family: 'Archivo', system-ui, sans-serif; font-size: 16px; font-weight: 800; }
+.practice .p-detail p { font-size: 11.5px; color: var(--dim); }
+.p-detail .k { display: block; font-size: 9px; letter-spacing: 0.16em; color: var(--dim); margin-bottom: 4px; }
+.p-detail b { font-size: 15px; font-weight: 600; }
+.p-detail b.ok { color: var(--acc); }
+.p-rungs { display: flex; align-items: center; gap: 4px; }
+.p-rungs i { width: 14px; height: 14px; border: 1px solid var(--line); }
+.p-rungs i.done { background: var(--acc); border-color: var(--acc); }
+.p-rungs span { margin-left: 8px; font-size: 11px; color: var(--dim); }
+
+/* ---------- note ---------- */
+
+.practice .p-note { font-size: 11.5px; line-height: 1.85; color: var(--dim); font-weight: 300; max-width: 76ch; }
+.p-note b { color: var(--body); font-weight: 500; }
+.p-note a { color: var(--acc); border-bottom: 1px solid var(--line); }
+
+@media (max-width: 860px) {
+  .p-stats { grid-template-columns: 1fr 1fr; }
+  .p-detail { grid-template-columns: 1fr 1fr; }
+}
+
+.p-hit { fill: none; stroke: transparent; stroke-width: 12; cursor: pointer; pointer-events: stroke; }
+
+.p-chips { align-items: center; }
+.p-chips .k { font-size: 9px; letter-spacing: 0.16em; color: var(--dim); margin-right: 6px; }
+.p-all { margin: 0 0 14px; }
+.p-all summary { cursor: pointer; font-size: 11px; color: var(--dim); letter-spacing: 0.06em; padding: 4px 0; width: max-content; }
+.p-all summary:hover { color: var(--ink); }
+.p-all .p-chips { margin-top: 10px; }
+.practice p.p-split { margin: 4px 0 28px; max-width: none; font-size: 12.5px; color: var(--body); display: block; }
+.p-split b { color: var(--acc); font-weight: 600; }

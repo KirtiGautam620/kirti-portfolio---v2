@@ -1,4 +1,4 @@
-.card { border-top: 1px solid var(--line); cursor: pointer; }
+.card { border-top: 1px solid var(--line); cursor: pointer; scroll-margin-top: 72px; }
 .card:last-child { border-bottom: 1px solid var(--line); }
 
 .card-top {

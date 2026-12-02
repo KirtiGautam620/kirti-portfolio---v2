@@ -7,7 +7,7 @@ export default function Contact() {
   const [user, domain] = EMAIL.split("@");
 
   return (
-    <Section index="07" label="CONTACT">
+    <Section index="08" label="CONTACT">
       <div className="contact" id="contact">
         <a className="big-mail" href={`mailto:${EMAIL}`}>
           {user.toUpperCase()}

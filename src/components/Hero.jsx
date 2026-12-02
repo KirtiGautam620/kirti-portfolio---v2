@@ -1,7 +1,13 @@
 import React from "react";
 import DecodePlate from "./DecodePlate";
-import { GITHUB, HERO_INDEX, HERO_STATS, RESUME } from "../data/site";
+import { GITHUB, HERO_CLAIMS, HERO_INDEX, RESUME } from "../data/site";
+import practice from "../data/practice.json";
 import "../styles/Hero.css";
+
+const FILL = {
+  solved: practice.problems.length,
+  reviews: practice.problems.reduce((n, p) => n + p.reviews.length, 0),
+};
 
 export default function Hero() {
   return (
@@ -31,15 +37,6 @@ export default function Hero() {
             workflows and SQL underneath.
           </p>
 
-          <div className="hero-stats">
-            {HERO_STATS.map((s) => (
-              <div key={s.label}>
-                <b>{s.value}</b>
-                <span>{s.label}</span>
-              </div>
-            ))}
-          </div>
-
           <div className="hero-links">
             <a className="primary" href={RESUME} target="_blank" rel="noreferrer">
               VIEW CV ↗
@@ -56,6 +53,22 @@ export default function Hero() {
 
         <div className="hero-right">
           <DecodePlate />
+        </div>
+      </div>
+
+      <div className="claims">
+        <p className="claims-label">
+          {["ZERO", "ONE", "TWO", "THREE"][HERO_CLAIMS.length]} CLAIM{HERO_CLAIMS.length === 1 ? "" : "S"} · EACH ONE CHECKABLE
+        </p>
+        <div className="claims-grid" style={{ "--cols": HERO_CLAIMS.length }}>
+          {HERO_CLAIMS.map((c) => (
+            <a key={c.n} className="claim" href={c.href}>
+              <span className="claim-n">{c.n}</span>
+              <b>{c.claim}</b>
+              <p>{c.proof.replace(/\{(\w+)\}/g, (_, k) => FILL[k] ?? "")}</p>
+              <span className="claim-cta">{c.cta} ↓</span>
+            </a>
+          ))}
         </div>
       </div>
     </header>

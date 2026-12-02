@@ -1,4 +1,7 @@
 /* Selected work. Add a project by appending an object — nothing else to change.
+   `pos` places it on the ProjectMap: x from interfaces (0) to data & systems (1),
+   y from no AI (0) to agentic AI (1). Placed by hand — my judgement, not a
+   trained model. `short` is the label on the map.
    `links` renders as a row of buttons in the expanded card; omit it or leave it
    empty and the row simply doesn't appear. */
 
@@ -7,6 +10,8 @@ export const WORK = [
     n: "01",
     year: "2026",
     title: "Reneo",
+    pos: { x: 0.9, y: 0.08 },
+    short: "Reneo",
     kind: "Multi-Seller Commerce Platform",
     demo: "race",
     tags: ["TypeScript", "Express", "PostgreSQL", "Supabase", "Next.js", "Vitest"],
@@ -24,6 +29,8 @@ export const WORK = [
     n: "02",
     year: "2026",
     title: "MedusaAI",
+    pos: { x: 0.55, y: 0.94 },
+    short: "Medusa",
     kind: "Agentic AI Research Assistant",
     tags: ["LangGraph", "FastAPI", "React", "Groq", "Tavily", "Supabase"],
     body: [
@@ -40,6 +47,8 @@ export const WORK = [
     n: "03",
     year: "2025",
     title: "Telesana",
+    pos: { x: 0.42, y: 0.08 },
+    short: "Telesana",
     kind: "Telemedicine Platform",
     tags: ["Next.js", "React", "Supabase", "JWT"],
     body: [
@@ -56,6 +65,8 @@ export const WORK = [
     n: "04",
     year: "2026",
     title: "Loan Analytics & Credit Risk",
+    pos: { x: 0.86, y: 0.46 },
+    short: "Loan Analytics",
     kind: "Ten-View Tableau Dashboard",
     tags: ["Tableau", "SQL", "Feature Engineering"],
     body: [
@@ -74,6 +85,8 @@ export const WORK = [
     n: "05",
     year: "2026",
     title: "Himalayan Feeds",
+    pos: { x: 0.09, y: 0.2 },
+    short: "Himalayan",
     kind: "Brand Concept — Built on Spec",
     tags: ["Next.js", "TypeScript", "Framer Motion", "Tailwind"],
     body: [

@@ -24,16 +24,32 @@ export const CODEFORCES = "https://codeforces.com/profile/Ignitia620";
 
 /* The four numbered lines in the strip above the hero. */
 export const HERO_INDEX = [
-  { n: "01", text: "B.TECH AI/ML · CLASS OF 2028" },
+  { n: "01", text: "B.TECH AI/ML · CGPA 8.42 · CLASS OF 2028" },
   { n: "02", text: "MATHURA, UP · STUDYING IN PUNE" },
   { n: "03", text: "GAUTAMKIRTI620@GMAIL.COM" },
   { n: "04", text: "OPEN TO INTERNSHIPS · REMOTE OK" },
 ];
 
-export const HERO_STATS = [
-  { value: "8.42", label: "CGPA" },
-  { value: "05", label: "SHIPPED PROJECTS" },
-  { value: "2", label: "INTERNSHIPS" },
+/* The strip under the hero: a few claims, each linking to the proof for it.
+   `href` is an on-page anchor; #project-NN opens that project's card.
+   {solved} and {reviews} are filled from the exported practice data. */
+export const HERO_CLAIMS = [
+  {
+    n: "01",
+    claim: "Builds backends that survive simultaneous users.",
+    proof:
+      "Ten buyers hit the last item at once and exactly one order succeeds. Proven by a test against real Postgres, not just described.",
+    cta: "WATCH THE RACE",
+    href: "#project-01",
+  },
+  {
+    n: "02",
+    claim: "Practises on a schedule, with data to show it.",
+    proof:
+      "{reviews} revisions across {solved} problems, timed by a spaced-repetition scheduler I wrote, plotted as memory curves.",
+    cta: "SEE THE CURVES",
+    href: "#practice",
+  },
 ];
 
 export const CONTACT_ROWS = [

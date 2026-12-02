@@ -5,7 +5,7 @@ import "../styles/Skills.css";
 
 export default function Skills() {
   return (
-    <Section index="04" label="STACK">
+    <Section index="05" label="STACK">
       <div className="skills">
         {SKILLS.map((s) => (
           <div className="skill" key={s.n}>

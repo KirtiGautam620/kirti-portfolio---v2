@@ -7,6 +7,7 @@ import Hero from "./components/Hero";
 import Work from "./components/Work";
 import Experience from "./components/Experience";
 import About from "./components/About";
+import Practice from "./components/Practice";
 import Skills from "./components/Skills";
 import Education from "./components/Education";
 import Achievements from "./components/Achievements";
@@ -41,6 +42,7 @@ function App() {
                 <Work />
                 <Experience />
                 <About />
+                <Practice />
                 <Skills />
                 <Education />
                 <Achievements />

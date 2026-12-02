@@ -5,7 +5,7 @@ import "../styles/Achievements.css";
 
 export default function Achievements() {
   return (
-    <Section index="06" label="ACHIEVEMENTS">
+    <Section index="07" label="ACHIEVEMENTS">
       <div className="ach">
         {ACHIEVEMENTS.map((a) => (
           <div className="ach-row" key={a.title}>

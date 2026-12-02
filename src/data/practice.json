@@ -1,0 +1,889 @@
+{
+  "gaps": [
+    1,
+    2,
+    4,
+    8,
+    15,
+    30
+  ],
+  "exported": "2026-12-02",
+  "problems": [
+    {
+      "id": "concatenation-of-array",
+      "title": "Concatenation of Array",
+      "pattern": "Array",
+      "difficulty": "Easy",
+      "status": "Independent",
+      "solved": "2026-08-23",
+      "rung": 6,
+      "anchor": "2026-10-24",
+      "reviews": [
+        {
+          "date": "2026-08-24",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-08-26",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-08-30",
+          "result": "remembered",
+          "rung": 3
+        },
+        {
+          "date": "2026-09-07",
+          "result": "remembered",
+          "rung": 4
+        },
+        {
+          "date": "2026-09-22",
+          "result": "remembered",
+          "rung": 5
+        },
+        {
+          "date": "2026-10-24",
+          "result": "remembered",
+          "rung": 6
+        }
+      ]
+    },
+    {
+      "id": "contains-duplicate",
+      "title": "Contains Duplicate",
+      "pattern": "Hashing",
+      "difficulty": "Easy",
+      "status": "Independent",
+      "solved": "2026-08-23",
+      "rung": 6,
+      "anchor": "2026-10-14",
+      "reviews": [
+        {
+          "date": "2026-08-24",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-08-26",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-08-30",
+          "result": "remembered",
+          "rung": 3
+        },
+        {
+          "date": "2026-08-30",
+          "result": "remembered",
+          "rung": 4
+        },
+        {
+          "date": "2026-09-14",
+          "result": "remembered",
+          "rung": 5
+        },
+        {
+          "date": "2026-10-14",
+          "result": "remembered",
+          "rung": 6
+        }
+      ]
+    },
+    {
+      "id": "valid-anagram",
+      "title": "Valid Anagram",
+      "pattern": "Array",
+      "difficulty": "Easy",
+      "status": "Independent",
+      "solved": "2026-08-23",
+      "rung": 6,
+      "anchor": "2026-10-24",
+      "reviews": [
+        {
+          "date": "2026-08-24",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-08-26",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-08-30",
+          "result": "remembered",
+          "rung": 3
+        },
+        {
+          "date": "2026-09-07",
+          "result": "remembered",
+          "rung": 4
+        },
+        {
+          "date": "2026-09-22",
+          "result": "remembered",
+          "rung": 5
+        },
+        {
+          "date": "2026-10-24",
+          "result": "remembered",
+          "rung": 6
+        }
+      ]
+    },
+    {
+      "id": "two-sum",
+      "title": "Two Sum",
+      "pattern": "Array",
+      "difficulty": "Easy",
+      "status": "Independent",
+      "solved": "2026-08-24",
+      "rung": 6,
+      "anchor": "2026-10-24",
+      "reviews": [
+        {
+          "date": "2026-08-25",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-08-27",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-08-31",
+          "result": "remembered",
+          "rung": 3
+        },
+        {
+          "date": "2026-09-08",
+          "result": "remembered",
+          "rung": 4
+        },
+        {
+          "date": "2026-09-23",
+          "result": "remembered",
+          "rung": 5
+        },
+        {
+          "date": "2026-10-24",
+          "result": "remembered",
+          "rung": 6
+        }
+      ]
+    },
+    {
+      "id": "longest-common-prefix",
+      "title": "Longest Common Prefix",
+      "pattern": "Array",
+      "difficulty": "Easy",
+      "status": "Hint",
+      "solved": "2026-08-27",
+      "rung": 6,
+      "anchor": "2026-10-26",
+      "reviews": [
+        {
+          "date": "2026-08-28",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-08-30",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-09-03",
+          "result": "remembered",
+          "rung": 3
+        },
+        {
+          "date": "2026-09-11",
+          "result": "remembered",
+          "rung": 4
+        },
+        {
+          "date": "2026-09-26",
+          "result": "remembered",
+          "rung": 5
+        },
+        {
+          "date": "2026-10-26",
+          "result": "remembered",
+          "rung": 6
+        }
+      ]
+    },
+    {
+      "id": "max-consecutive-ones",
+      "title": "Max Consecutive Ones",
+      "pattern": "Array",
+      "difficulty": "Easy",
+      "status": "Independent",
+      "solved": "2026-08-29",
+      "rung": 6,
+      "anchor": "2026-11-02",
+      "reviews": [
+        {
+          "date": "2026-08-30",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-09-01",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-09-05",
+          "result": "remembered",
+          "rung": 3
+        },
+        {
+          "date": "2026-09-13",
+          "result": "remembered",
+          "rung": 4
+        },
+        {
+          "date": "2026-09-28",
+          "result": "remembered",
+          "rung": 5
+        },
+        {
+          "date": "2026-11-02",
+          "result": "remembered",
+          "rung": 6
+        }
+      ]
+    },
+    {
+      "id": "group-anagrams",
+      "title": "Group Anagrams",
+      "pattern": "Array",
+      "difficulty": "Medium",
+      "status": "Hint",
+      "solved": "2026-09-02",
+      "rung": 6,
+      "anchor": "2026-11-02",
+      "reviews": [
+        {
+          "date": "2026-09-03",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-09-05",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-09-09",
+          "result": "remembered",
+          "rung": 3
+        },
+        {
+          "date": "2026-09-17",
+          "result": "remembered",
+          "rung": 4
+        },
+        {
+          "date": "2026-10-02",
+          "result": "remembered",
+          "rung": 5
+        },
+        {
+          "date": "2026-11-02",
+          "result": "remembered",
+          "rung": 6
+        }
+      ]
+    },
+    {
+      "id": "majority-element",
+      "title": "Majority Element",
+      "pattern": "Array",
+      "difficulty": "Easy",
+      "status": "Independent",
+      "solved": "2026-09-02",
+      "rung": 6,
+      "anchor": "2026-11-02",
+      "reviews": [
+        {
+          "date": "2026-09-03",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-09-05",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-09-09",
+          "result": "remembered",
+          "rung": 3
+        },
+        {
+          "date": "2026-09-17",
+          "result": "remembered",
+          "rung": 4
+        },
+        {
+          "date": "2026-10-02",
+          "result": "remembered",
+          "rung": 5
+        },
+        {
+          "date": "2026-11-02",
+          "result": "remembered",
+          "rung": 6
+        }
+      ]
+    },
+    {
+      "id": "sort-colors",
+      "title": "Sort Colors",
+      "pattern": "Array",
+      "difficulty": "Medium",
+      "status": "Independent",
+      "solved": "2026-09-04",
+      "rung": 6,
+      "anchor": "2026-11-06",
+      "reviews": [
+        {
+          "date": "2026-09-05",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-09-07",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-09-11",
+          "result": "remembered",
+          "rung": 3
+        },
+        {
+          "date": "2026-09-19",
+          "result": "remembered",
+          "rung": 4
+        },
+        {
+          "date": "2026-10-04",
+          "result": "remembered",
+          "rung": 5
+        },
+        {
+          "date": "2026-11-06",
+          "result": "remembered",
+          "rung": 6
+        }
+      ]
+    },
+    {
+      "id": "top-k-frequent-elements",
+      "title": "Top K Frequent Elements",
+      "pattern": "Array",
+      "difficulty": "Medium",
+      "status": "Independent",
+      "solved": "2026-09-06",
+      "rung": 6,
+      "anchor": "2026-11-06",
+      "reviews": [
+        {
+          "date": "2026-09-07",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-09-09",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-09-13",
+          "result": "remembered",
+          "rung": 3
+        },
+        {
+          "date": "2026-09-21",
+          "result": "remembered",
+          "rung": 4
+        },
+        {
+          "date": "2026-10-06",
+          "result": "remembered",
+          "rung": 5
+        },
+        {
+          "date": "2026-11-06",
+          "result": "remembered",
+          "rung": 6
+        }
+      ]
+    },
+    {
+      "id": "set-mismatch",
+      "title": "Set Mismatch",
+      "pattern": "Array",
+      "difficulty": "Easy",
+      "status": "Independent",
+      "solved": "2026-09-10",
+      "rung": 6,
+      "anchor": "2026-11-09",
+      "reviews": [
+        {
+          "date": "2026-09-11",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-09-13",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-09-17",
+          "result": "remembered",
+          "rung": 3
+        },
+        {
+          "date": "2026-09-25",
+          "result": "remembered",
+          "rung": 4
+        },
+        {
+          "date": "2026-10-10",
+          "result": "remembered",
+          "rung": 5
+        },
+        {
+          "date": "2026-11-09",
+          "result": "remembered",
+          "rung": 6
+        }
+      ]
+    },
+    {
+      "id": "reverse-string",
+      "title": "Reverse String",
+      "pattern": "Two Pointers",
+      "difficulty": "Easy",
+      "status": "Independent",
+      "solved": "2026-09-12",
+      "rung": 6,
+      "anchor": "2026-11-11",
+      "reviews": [
+        {
+          "date": "2026-09-13",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-09-15",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-09-19",
+          "result": "remembered",
+          "rung": 3
+        },
+        {
+          "date": "2026-09-27",
+          "result": "remembered",
+          "rung": 4
+        },
+        {
+          "date": "2026-10-12",
+          "result": "remembered",
+          "rung": 5
+        },
+        {
+          "date": "2026-11-11",
+          "result": "remembered",
+          "rung": 6
+        }
+      ]
+    },
+    {
+      "id": "happy-number",
+      "title": "Happy Number",
+      "pattern": "Array",
+      "difficulty": "Easy",
+      "status": "Independent",
+      "solved": "2026-09-16",
+      "rung": 6,
+      "anchor": "2026-11-15",
+      "reviews": [
+        {
+          "date": "2026-09-17",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-09-19",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-09-23",
+          "result": "remembered",
+          "rung": 3
+        },
+        {
+          "date": "2026-10-01",
+          "result": "remembered",
+          "rung": 4
+        },
+        {
+          "date": "2026-10-16",
+          "result": "remembered",
+          "rung": 5
+        },
+        {
+          "date": "2026-11-15",
+          "result": "remembered",
+          "rung": 6
+        }
+      ]
+    },
+    {
+      "id": "palindrome-number",
+      "title": "Palindrome Number",
+      "pattern": "Array",
+      "difficulty": "Easy",
+      "status": "Independent",
+      "solved": "2026-09-18",
+      "rung": 6,
+      "anchor": "2026-11-18",
+      "reviews": [
+        {
+          "date": "2026-09-19",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-09-21",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-09-25",
+          "result": "remembered",
+          "rung": 3
+        },
+        {
+          "date": "2026-10-03",
+          "result": "remembered",
+          "rung": 4
+        },
+        {
+          "date": "2026-10-18",
+          "result": "remembered",
+          "rung": 5
+        },
+        {
+          "date": "2026-11-18",
+          "result": "remembered",
+          "rung": 6
+        }
+      ]
+    },
+    {
+      "id": "3sum",
+      "title": "3Sum",
+      "pattern": "Array",
+      "difficulty": "Easy",
+      "status": "Independent",
+      "solved": "2026-09-21",
+      "rung": 6,
+      "anchor": "2026-11-23",
+      "reviews": [
+        {
+          "date": "2026-09-22",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-09-24",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-09-28",
+          "result": "remembered",
+          "rung": 3
+        },
+        {
+          "date": "2026-10-06",
+          "result": "remembered",
+          "rung": 4
+        },
+        {
+          "date": "2026-10-24",
+          "result": "remembered",
+          "rung": 5
+        },
+        {
+          "date": "2026-11-23",
+          "result": "remembered",
+          "rung": 6
+        }
+      ]
+    },
+    {
+      "id": "valid-palindrome",
+      "title": "Valid Palindrome",
+      "pattern": "Two Pointers",
+      "difficulty": "Easy",
+      "status": "Independent",
+      "solved": "2026-09-29",
+      "rung": 5,
+      "anchor": "2026-11-02",
+      "reviews": [
+        {
+          "date": "2026-09-30",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-10-02",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-10-06",
+          "result": "remembered",
+          "rung": 3
+        },
+        {
+          "date": "2026-10-14",
+          "result": "remembered",
+          "rung": 4
+        },
+        {
+          "date": "2026-11-02",
+          "result": "remembered",
+          "rung": 5
+        }
+      ]
+    },
+    {
+      "id": "longest-consecutive-sequence",
+      "title": "Longest Consecutive Sequence",
+      "pattern": "Array",
+      "difficulty": "Medium",
+      "status": "Independent",
+      "solved": "2026-10-08",
+      "rung": 5,
+      "anchor": "2026-11-09",
+      "reviews": [
+        {
+          "date": "2026-10-09",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-10-11",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-10-15",
+          "result": "remembered",
+          "rung": 3
+        },
+        {
+          "date": "2026-10-24",
+          "result": "remembered",
+          "rung": 4
+        },
+        {
+          "date": "2026-11-09",
+          "result": "remembered",
+          "rung": 5
+        }
+      ]
+    },
+    {
+      "id": "plus-one",
+      "title": "Plus One",
+      "pattern": "Array",
+      "difficulty": "Easy",
+      "status": "Independent",
+      "solved": "2026-10-17",
+      "rung": 5,
+      "anchor": "2026-11-18",
+      "reviews": [
+        {
+          "date": "2026-10-18",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-10-20",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-10-24",
+          "result": "remembered",
+          "rung": 3
+        },
+        {
+          "date": "2026-11-02",
+          "result": "remembered",
+          "rung": 4
+        },
+        {
+          "date": "2026-11-18",
+          "result": "remembered",
+          "rung": 5
+        }
+      ]
+    },
+    {
+      "id": "count-subarrays-with-loose-bounds",
+      "title": "Count Subarrays With Loose Bounds",
+      "pattern": "Array",
+      "difficulty": "Medium",
+      "status": "Hint",
+      "solved": "2026-10-25",
+      "rung": 5,
+      "anchor": "2026-11-29",
+      "reviews": [
+        {
+          "date": "2026-10-26",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-11-02",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-11-06",
+          "result": "remembered",
+          "rung": 3
+        },
+        {
+          "date": "2026-11-14",
+          "result": "remembered",
+          "rung": 4
+        },
+        {
+          "date": "2026-11-29",
+          "result": "remembered",
+          "rung": 5
+        }
+      ]
+    },
+    {
+      "id": "container-with-most-water",
+      "title": "Container With Most Water",
+      "pattern": "Two Pointers",
+      "difficulty": "Medium",
+      "status": "Hint",
+      "solved": "2026-11-22",
+      "rung": 3,
+      "anchor": "2026-11-29",
+      "reviews": [
+        {
+          "date": "2026-11-23",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-11-25",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-11-29",
+          "result": "remembered",
+          "rung": 3
+        }
+      ]
+    },
+    {
+      "id": "two-sum-ii-input-array-is-sorted",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "pattern": "Two Pointers",
+      "difficulty": "Medium",
+      "status": "Hint",
+      "solved": "2026-11-22",
+      "rung": 3,
+      "anchor": "2026-11-29",
+      "reviews": [
+        {
+          "date": "2026-11-23",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-11-25",
+          "result": "remembered",
+          "rung": 2
+        },
+        {
+          "date": "2026-11-29",
+          "result": "remembered",
+          "rung": 3
+        }
+      ]
+    },
+    {
+      "id": "best-time-to-buy-and-sell-stock",
+      "title": "Best Time to Buy and Sell Stock",
+      "pattern": "Sliding Window",
+      "difficulty": "Easy",
+      "status": "Hint",
+      "solved": "2026-11-23",
+      "rung": 2,
+      "anchor": "2026-11-27",
+      "reviews": [
+        {
+          "date": "2026-11-24",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-11-27",
+          "result": "remembered",
+          "rung": 2
+        }
+      ]
+    },
+    {
+      "id": "longest-substring-without-repeating-characters",
+      "title": "Longest Substring Without Repeating Characters",
+      "pattern": "Sliding Window",
+      "difficulty": "Medium",
+      "status": "Hint",
+      "solved": "2026-11-23",
+      "rung": 2,
+      "anchor": "2026-11-27",
+      "reviews": [
+        {
+          "date": "2026-11-24",
+          "result": "remembered",
+          "rung": 1
+        },
+        {
+          "date": "2026-11-27",
+          "result": "remembered",
+          "rung": 2
+        }
+      ]
+    }
+  ]
+}
