@@ -8,6 +8,7 @@ export const WORK = [
     year: "2026",
     title: "Reneo",
     kind: "Multi-Seller Commerce Platform",
+    demo: "race",
     tags: ["TypeScript", "Express", "PostgreSQL", "Supabase", "Next.js", "Vitest"],
     body: [
       "Multi-seller commerce backend built for correctness under concurrency — two buyers hitting the last unit at the same instant cannot both succeed.",

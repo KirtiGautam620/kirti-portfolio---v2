@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import Section from "./Section";
+import RaceDemo from "./RaceDemo";
 import { WORK } from "../data/work";
 import "../styles/Work.css";
 
@@ -29,6 +30,7 @@ export default function Work() {
                 {p.body.map((b, i) => (
                   <p key={i}>{b}</p>
                 ))}
+                {p.demo === "race" && <RaceDemo active={open === p.n} />}
                 {p.links?.length > 0 && (
                   <div className="card-links">
                     {p.links.map((l) => (
