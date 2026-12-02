@@ -71,25 +71,6 @@ export const WORK = [
   },
   {
     n: "05",
-    year: "2025",
-    title: "Attendance Calculator",
-    kind: "Cross-Platform Mobile Tracker",
-    tags: ["React Native", "JavaScript"],
-    body: [
-      "Daily attendance marking with automatic percentage calculation.",
-      "Instant feedback on exactly how many classes can still be missed.",
-      "Component-based UI shipped for both platforms from one codebase.",
-    ],
-    links: [
-      {
-        label: "DEMO VIDEO",
-        href: "https://drive.google.com/file/d/120KERs_uqruE6xrrzJo-DfCa4fwM2lAB/view",
-      },
-      { label: "CODE", href: "https://github.com/KirtiGautam620/Attendence_calculator-" },
-    ],
-  },
-  {
-    n: "06",
     year: "2026",
     title: "Himalayan Feeds",
     kind: "Brand Concept — Built on Spec",
