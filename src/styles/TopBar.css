@@ -42,6 +42,12 @@
 
 .clk { font-variant-numeric: tabular-nums; }
 
+.topbar-links { display: none; gap: 20px; font-size: 9.5px; letter-spacing: 0.16em; }
+.topbar-links a { color: var(--dim); padding: 4px 0; border-bottom: 1px solid transparent; transition: color 160ms ease, border-color 160ms ease; }
+.topbar-links a:hover { color: var(--ink); }
+.topbar-links a.on { color: var(--acc); border-color: var(--acc); }
+@media (min-width: 1180px) { .topbar-links { display: flex; } }
+
 @media (max-width: 600px) {
   .clk { display: none; }
 }
