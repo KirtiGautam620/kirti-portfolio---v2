@@ -65,3 +65,11 @@ export const CONTACT_ROWS = [
   { k: "RESUME", href: RESUME, text: "View PDF ↗", external: true },
   { k: "DOWNLOAD", href: RESUME, text: "Save a copy ↓", download: "Kirti-Gautam-Resume.pdf" },
 ];
+
+/* The handwritten note under About. `em` is the part that gets underlined and
+   must appear inside `text`. */
+export const THOUGHT = {
+  text: "I'm walking toward work that matters, with open eyes, steady hands and a lot of questions. I don't know every turn yet, and that's the best part.",
+  em: "open eyes, steady hands",
+  sign: "Kirti",
+};

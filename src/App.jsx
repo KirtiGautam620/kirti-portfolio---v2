@@ -11,6 +11,7 @@ import Practice from "./components/Practice";
 import Skills from "./components/Skills";
 import Education from "./components/Education";
 import Achievements from "./components/Achievements";
+import HandNote from "./components/HandNote";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
@@ -46,6 +47,7 @@ function App() {
                 <Skills />
                 <Education />
                 <Achievements />
+                <HandNote />
                 <Contact />
               </>
             }

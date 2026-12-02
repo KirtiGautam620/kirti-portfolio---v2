@@ -1,10 +1,12 @@
 import React from "react";
 import Section from "./Section";
+import RhythmCard from "./RhythmCard";
 import "../styles/About.css";
 
 export default function About() {
   return (
     <Section index="03" label="ABOUT">
+      <div className="about-wrap">
       <div className="about">
         <p className="about-lead">
           I like problems where the answer has to actually run in production.
@@ -27,6 +29,8 @@ export default function About() {
           Outside code: DSA practice, Tableau, and building small strange things
           like the plate at the top of this page.
         </p>
+      </div>
+      <RhythmCard />
       </div>
     </Section>
   );

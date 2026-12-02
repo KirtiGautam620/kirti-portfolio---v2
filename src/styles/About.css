@@ -1,3 +1,5 @@
+.about-wrap { display: grid; grid-template-columns: minmax(0, 62ch) minmax(0, 1fr); gap: 56px; align-items: start; }
+.about-wrap .rh { justify-self: end; }
 .about { max-width: 62ch; display: flex; flex-direction: column; gap: 20px; }
 
 .about-lead {
@@ -13,4 +15,9 @@
   color: var(--dim) !important;
   border-left: 1px solid var(--acc);
   padding-left: 16px;
+}
+
+@media (max-width: 900px) {
+  .about-wrap { grid-template-columns: 1fr; gap: 40px; }
+  .about-wrap .rh { justify-self: start; }
 }
