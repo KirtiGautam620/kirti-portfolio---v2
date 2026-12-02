@@ -5,12 +5,11 @@ export const EXPERIENCE = [
     company: "Bugni Labs",
     role: "Agentic AI Engineering Intern",
     span: "AUG 2026 — DEC 2026",
-    tags: ["Agentic AI", "Remote"],
-    // TODO: replace these with what you actually build once the internship is
-    // under way — they are only what the offer letter supports for now.
+    tags: ["Agentic AI", "GitHub", "Jira", "Remote"],
     points: [
-      "Intern for the August–December 2026 Agentic AI cohort.",
-      "Applied Agentic AI engineering across a four-month remote term.",
+      "Building a code review agent that reviews GitHub pull requests, with the linked Jira ticket as context for what the change is meant to do.",
+      "The agent reviews and comments but never approves or merges: a human makes the final call.",
+      "Part of the August–December 2026 Agentic AI cohort, a four-month remote term.",
     ],
   },
   {
