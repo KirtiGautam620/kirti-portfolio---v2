@@ -1,0 +1,34 @@
+name: Sync practice data
+
+on:
+  schedule:
+    - cron: "30 20 * * *" # daily, after the evening practice session (UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: KirtiGautam620/daily-dsa-practice
+          path: daily-dsa-practice
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/export-practice.mjs daily-dsa-practice
+      - name: Commit if changed
+        run: |
+          # ignore the "exported" date so a no-op day doesn't trigger a deploy
+          if git diff --quiet -I'"exported"' -- src/data/practice.json; then
+            echo "No changes."; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/practice.json
+          git commit -m "chore: sync practice data"
+          git push
