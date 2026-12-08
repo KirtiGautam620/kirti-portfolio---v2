@@ -7,7 +7,7 @@
     15,
     30
   ],
-  "exported": "2026-12-07",
+  "exported": "2026-12-08",
   "problems": [
     {
       "id": "concatenation-of-array",
@@ -799,8 +799,8 @@
       "difficulty": "Medium",
       "status": "Hint",
       "solved": "2026-11-22",
-      "rung": 3,
-      "anchor": "2026-11-29",
+      "rung": 4,
+      "anchor": "2026-12-07",
       "reviews": [
         {
           "date": "2026-11-23",
@@ -816,6 +816,11 @@
           "date": "2026-11-29",
           "result": "remembered",
           "rung": 3
+        },
+        {
+          "date": "2026-12-07",
+          "result": "remembered",
+          "rung": 4
         }
       ]
     },
@@ -826,8 +831,8 @@
       "difficulty": "Medium",
       "status": "Hint",
       "solved": "2026-11-22",
-      "rung": 3,
-      "anchor": "2026-11-29",
+      "rung": 4,
+      "anchor": "2026-12-07",
       "reviews": [
         {
           "date": "2026-11-23",
@@ -843,6 +848,11 @@
           "date": "2026-11-29",
           "result": "remembered",
           "rung": 3
+        },
+        {
+          "date": "2026-12-07",
+          "result": "remembered",
+          "rung": 4
         }
       ]
     },
@@ -907,13 +917,18 @@
       "difficulty": "Medium",
       "status": "Solution",
       "solved": "2026-12-05",
-      "rung": 1,
-      "anchor": "2026-12-06",
+      "rung": 2,
+      "anchor": "2026-12-08",
       "reviews": [
         {
           "date": "2026-12-06",
           "result": "remembered",
           "rung": 1
+        },
+        {
+          "date": "2026-12-08",
+          "result": "remembered",
+          "rung": 2
         }
       ]
     }
